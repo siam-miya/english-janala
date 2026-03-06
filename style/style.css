@@ -1,0 +1,14 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+.font-bangla {
+      font-family: "Hind Siliguri", sans-serif;
+}
+.container {
+    max-width: 1760px;
+    margin: 0 auto;
+}
+.active {
+    background-color: #0d6efd;
+    color: white;
+}
